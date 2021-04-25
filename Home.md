@@ -49,6 +49,6 @@ Imp2 <- DIMAR::dimar(mtx = mtx, pattern = "^AD\\d|^C\\d", methods = c('impSeqRob
 
 
 
-[[Images/facethistplot.png | width=500px]]
-[[Images/heatmap.png | width=500px]]
+[[Images/facethistplot.png | width=800px]]
+[[Images/heatmap.png | width=800px]]
 [[Images/densityplot.png | width=500px]]
