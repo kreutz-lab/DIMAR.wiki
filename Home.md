@@ -7,7 +7,10 @@ Missing value imputation is a crucial and essential step in a proteomics analysi
 
 
 ## Implementation
-[[Images/DIMAcode.png | width=500px]]
+<p align="center">
+ [[Images/DIMAcode.png | width=500px]]
+</p>
+
 
 - The pattern of missing values in the original data *O* is learned by logistic regression analysis.
 - A reference data *R* with fewer MVs is constructed from the original data *O* to evaluate imputation performance on.
