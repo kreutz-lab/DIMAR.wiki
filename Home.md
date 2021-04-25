@@ -17,7 +17,7 @@ Missing value imputation is a crucial and essential step in a proteomics analysi
 
 
 
-# Examples
+## Examples
 
 DIMAR can take a numeric matrix or the file path to a MaxQuant ProteinGroups file as an input. The data is reduced to the columns which include `pattern` in their sample names. The imputation algorithms can be defined by the user, by default the nine most frequently selected algorithms of 142 Pride data sets are applied.
 
