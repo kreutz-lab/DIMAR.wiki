@@ -46,3 +46,9 @@ Same example with defining the imputation algorithms:
 ```
 Imp2 <- DIMAR::dimar(mtx = mtx, pattern = "^AD\\d|^C\\d", methods = c('impSeqRob','impSeq','missForest','imputePCA','ppca','bpca'))
 ```
+
+
+
+[[Images/facethistplot.pdf | width=500px]]
+[[Images/heatmap.pdf | width=500px]]
+[[Images/densityplot.pdf | width=500px]]
