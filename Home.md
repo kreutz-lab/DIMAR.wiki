@@ -79,5 +79,5 @@ dimarPlotSampleDensity(mtx)
 ```
 
 <p align="center">
-[[Images/densityplot.png | width=500px]]
+[[Images/densityplot.png | width=300px]]
 </p>
