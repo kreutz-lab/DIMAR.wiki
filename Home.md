@@ -69,7 +69,7 @@ dimarPlotHeatmap(mtx)
 ```
 
 <p align="center">
-[[Images/heatmap.png | width=800px]]
+[[Images/heatmap.png | width=400px]]
 </p>
 
 - Protein intensity distribution of each sample
