@@ -50,7 +50,7 @@ Same example with defining the imputation algorithms:
 Imp2 <- DIMAR::dimar(mtx = mtx, pattern = "^AD\\d|^C\\d", methods = c('impSeqRob','impSeq','missForest','imputePCA','ppca','bpca'))
 ```
 
-DIMAR also offers a set of for visualiazation functions:
+DIMAR also offers a set of visualization functions:
 
 - Faceted histogram displaying the percentage of missing values for separate intensity intervals (adapted from Mingyi Liu, Ashok Dongre, Proper imputation of missing values in proteomics datasets for differential expression analysis, Briefings in Bioinformatics, 2020; https://doi.org/10.1093/bib/bbaa112)
 
@@ -62,7 +62,7 @@ dimarPlotFacetHist(mtx)
 [[Images/facethistplot.png | width=800px]]
 </p>
 
-- Heatmap of the protein intensity of a dataset. The samples are displayed in the columns and the proteins in the rows. The proteins are sorted according to an increasing number of missing values and a decreasing mean across all samples.
+- Heatmap of the protein intensity. The samples are displayed in the columns and the proteins in the rows. The proteins are sorted according to an increasing number of missing values and a decreasing mean protein intensity across all samples.
 
 ```
 dimarPlotHeatmap(mtx)
