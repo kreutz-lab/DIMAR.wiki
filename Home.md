@@ -50,6 +50,8 @@ Same example with defining the imputation algorithms:
 Imp2 <- DIMAR::dimar(mtx = mtx, pattern = "^AD\\d|^C\\d", methods = c('impSeqRob','impSeq','missForest','imputePCA','ppca','bpca'))
 ```
 
+### Visualization
+
 DIMAR also offers a set of visualization functions:
 
 - Faceted histogram displaying the percentage of missing values for separate intensity intervals (adapted from Mingyi Liu, Ashok Dongre, Proper imputation of missing values in proteomics datasets for differential expression analysis, Briefings in Bioinformatics, 2020; https://doi.org/10.1093/bib/bbaa112)
