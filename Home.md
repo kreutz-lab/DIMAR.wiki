@@ -1,6 +1,6 @@
 Welcome to the DIMAR wiki!
 
-Janine Egert, Bettina Warscheid, and Clemens Kreutz. *DIMA: Data-driven selection of a suitable imputation algorithm.* bioRxiv, 2020. doi: 10.1101/2020.10.13.323618.
+Egert J, Brombacher E, Warscheid B, and Kreutz C. *DIMA: Data-driven Selection of an Imputation Algorithm*. J Proteome Res, 2021. doi: [10.1021/acs.jproteome.1c00119](https://pubs.acs.org/doi/abs/10.1021/acs.jproteome.1c00119). 
 
 ## Short description
 Missing value imputation is a crucial and essential step in a proteomics analysis pipeline and downstream analyses are highly affected by this processing step. To facilitate the decision for a well-performing imputation method, a novel concept for data-driven recommendation of a high-performing imputation algorithm is presented. DIMA has the advantage that it combines the learning of the individual pattern of MVs in a given data set with the testing of many different imputation strategies to suggest the best-performing algorithm for the specific input data.
